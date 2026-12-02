@@ -53,7 +53,7 @@ Reproduce the complete experiment
 The following is the single end-to-end workflow for macOS/Linux. Use the actual GitHub repository URL in the clone command. Before the data check, place the six CICIoV2024 decimal CSVs in `data/ciciov2024/`; the raw files are not included in this repository.
 ```bash
 # Clone and enter the project
-git clone https://github.com/YOUR_USERNAME/FedBHD2.git
+git clone git@github.com:debashis2124/FedBHD2.git
 cd FedBHD2
 
 # Install dependencies
